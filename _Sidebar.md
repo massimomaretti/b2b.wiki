@@ -1,3 +1,3 @@
-*home
-*nothome
-*backtoschool
++home
++nothome
++backtoschool
